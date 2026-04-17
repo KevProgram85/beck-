@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Perfil</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER PERFIL -->
+<section class="perfil">
+
+    <img src="img/brow.png" class="foto-perfil">
+
+    <div class="info-perfil">
+
+        <h1>@BeckdelTest</h1>
+
+        <div class="estadisticas">
+            <p><strong>130</strong> posts</p>
+            <p><strong>354</strong> followers</p>
+            <p><strong>254</strong> following</p>
+        </div>
+
+        <p class="frase">
+        "Ya he perdido el contacto con algunas de las personas que solía ser."  
+        <br>— Joan Didion
+        </p>
+
+        <a href="segundo.html"><button class="btn-segundo">Ir a Segundo</button></a>
+
+    </div>
+
+</section>
+
+
+<!-- GALERIA -->
+<section class="galeria">
+
+    <img src="img/selfie.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Caos compartido siempre sabe mejor #friends
+                         ella entiende mis silencios #bestie
+                         mis pensamientos tienen testigo #friendship
+                         complicidad sin explicación #bff
+                         dos versiones del mismo caos #friends">
+
+    <img src="img/turron.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="helado simple, pensamiento complicado #smallthings">
+
+    <img src="img/playa.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Mirando la inmensidad y sintiendo todo más pequeño #ocean #thoughts">
+
+    <img src="img/sadyy.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Isla misteriosa donde el tiempo se siente distinto. Caminamos con @CLYDE y @ANYA, entre sal, recuerdos y #familia. #reflexión #memoria #nostalgia">
+
+    <img src="img/campamento.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Perderse para pensar #camp
+                              el bosque escucha #escape
+                              silencio necesario #camping
+                              lejos del ruido #nature
+                              pensamientos lentos #forest
+                              pausa mental #outdoors
+                              menos mundo más yo #camp
+                              escribir en silencio #nature
+                              desconectar ayuda #escape">
+
+    <img src="img/uni.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Selfie saliendo de la UNI #estudiar da frutos">
+
+    <img src="img/yoga2.jpg" 
+         onclick="abrirModal(this)"
+         data-descripcion="#Yoga en el parque, respirando aire fresco y encontrando equilibrio entre cuerpo y mente. #yogapose #mindfulness #nature">
+
+    <img src="img/amigas.jpg" 
+         onclick="abrirModal(this)"
+         data-descripcion="Las amo chicas #amigas #momentos #complicidad">
+
+    <img src="img/alumnos.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Respirar juntas también enseña #yoga #clase
+                         equilibrio dentro y fuera del aula #yogaclass
+                         aprender a soltar #mindbody
+                         silencio compartido #yoga
+                         crecer con cada postura #practice">
+
+    <img src="img/brow.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="El polo me encanto buen diseño verdad chicos">
+
+    <img src="img/mudansa.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="BeckdelTest Mudándome a mi nuevo apartamento! #TBT #JuevesDeRecuerdo">
+
+    <img src="img/libro.jpg" 
+         onclick="abrirModal(this)"
+         data-descripcion="Paula fox increible verdad #leer es vivir #libros">
+
+    <img src="img/selfie.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Aqui casual con mi amiga #selfie #amigas #momentos">
+
+    <img src="img/helado.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="La fresa mi sabor favorito">
+
+    <img src="img/img.png" 
+         onclick="abrirModal(this)"
+         data-descripcion="Aqui de visita en la casa de una amiga">
+
+</section>
+
+
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+
+<span class="cerrar" onclick="cerrarModal()">✕</span>
+
+<div class="contenido-modal">
+
+<img id="imagenGrande">
+
+<div class="descripcion">
+    <div class="perfil-modal">
+        <div class="avatar-simulado"></div>
+        <span class="nombre-modal">@BeckdelTest</span>
+    </div>
+    <p id="textoDescripcion"></p>
+    <div class="spacer-modal"></div>
+    <div class="post-area">
+        <textarea placeholder="Agregar un comentario"></textarea>
+    </div>
+    <div class="acciones-fijas">
+        <button class="btn-like" aria-label="Like"></button>
+        <button class="btn-share" aria-label="Share"></button>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
